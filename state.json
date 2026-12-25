@@ -11,17 +11,9 @@
     "favorable": false,
     "last_change": "2026-12-16T18:57:08.724374+01:00"
   },
-  "Le Brusc — Six-Fours-les-Plages|J-1|2026-12-17": {
-    "favorable": true,
-    "last_change": "2026-12-16T03:56:20.972767+01:00"
-  },
   "La Madrague — Giens|J-3|2026-12-19": {
     "favorable": false,
     "last_change": "2026-12-16T03:56:21.023889+01:00"
-  },
-  "La Madrague — Giens|J-1|2026-12-17": {
-    "favorable": true,
-    "last_change": "2026-12-16T03:56:21.245882+01:00"
   },
   "Le Brusc — Six-Fours-les-Plages|J-3|2026-12-20": {
     "favorable": true,
@@ -134,5 +126,21 @@
   "La Madrague — Giens|J-1|2026-12-24": {
     "favorable": false,
     "last_change": "2026-12-23T15:53:05.466000+01:00"
+  },
+  "Le Brusc — Six-Fours-les-Plages|J-3|2026-12-28": {
+    "favorable": false,
+    "last_change": "2026-12-25T15:46:06.917230+01:00"
+  },
+  "Le Brusc — Six-Fours-les-Plages|J-1|2026-12-26": {
+    "favorable": false,
+    "last_change": "2026-12-25T15:46:06.917267+01:00"
+  },
+  "La Madrague — Giens|J-3|2026-12-28": {
+    "favorable": false,
+    "last_change": "2026-12-25T15:46:07.016653+01:00"
+  },
+  "La Madrague — Giens|J-1|2026-12-26": {
+    "favorable": false,
+    "last_change": "2026-12-25T15:46:07.016690+01:00"
   }
 }
